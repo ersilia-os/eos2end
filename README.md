@@ -37,7 +37,7 @@ Below are the **Output Columns** of the model:
 - **S3 Storage**: [https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos2end.zip](https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos2end.zip)
 
 ### Resource Consumption
-- **Model Size (Mb):** `123`
+- **Model Size (Mb):** `124`
 - **Environment Size (Mb):** `1854`
 
 

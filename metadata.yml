@@ -2,14 +2,14 @@ Identifier: eos2end
 Slug: cyclic-peptide-permeability
 Status: In progress
 Title: GSGE Cyclic Peptide PAMPA Permeability
-Description: Predicts how well cyclic peptides cross an artificial membrane by
-  passive diffusion (PAMPA assay). GSGE splits each peptide into fragments
-  learned from data and reads them as a graph, adding seven 2D and 3D
-  descriptors. Twelve graph convolutional networks, trained on PAMPA data from
-  CycPeptMPDB, are averaged. The authors report a mean absolute error of 0.33
-  log units on 344 test peptides. Stereochemistry is ignored, so D and L
-  variants cannot be told apart. Transfer to Caco-2 and RRCK cell assays is
-  weak, and small molecules are out of scope. We added a fixed random seed to
+Description: Predicts how well cyclic peptides cross an artificial membrane by 
+  passive diffusion (PAMPA assay). GSGE splits each peptide into fragments 
+  learned from data and reads them as a graph, adding seven 2D and 3D 
+  descriptors. Twelve graph convolutional networks, trained on PAMPA data from 
+  CycPeptMPDB, are averaged. The authors report a mean absolute error of 0.33 
+  log units on 344 test peptides. Stereochemistry is ignored, so D and L 
+  variants cannot be told apart. Transfer to Caco-2 and RRCK cell assays is 
+  weak, and small molecules are out of scope. We added a fixed random seed to 
   the 3D step.
 Deployment:
   - Local
@@ -24,7 +24,7 @@ Output:
   - Value
 Output Dimension: 1
 Output Consistency: Fixed
-Interpretation: Predicted log10 PAMPA permeability (Papp, cm/s) from -8 to -4;
+Interpretation: Predicted log10 PAMPA permeability (Papp, cm/s) from -8 to -4; 
   higher values mean the cyclic peptide is more permeable.
 Tag:
   - Permeability
@@ -41,3 +41,4 @@ Publication: https://doi.org/10.1021/acs.jcim.6c01407
 Source Code: https://github.com/CDDLeiden/GSGE-Benchmarking
 License: MIT
 Contributor: TiagoJanela
+Incorporation Date: '2026-12-24'

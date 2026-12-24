@@ -1,1 +1,2 @@
 name,type,direction,description
+pampa_logpapp,float,high,Predicted log10 of the apparent permeability (Papp in cm/s) of a cyclic peptide in the PAMPA assay from -8 to -4

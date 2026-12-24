@@ -1,1 +1,4 @@
 smiles
+O=C1[C@H](CC(C)C)NC(=O)[C@H](C)NC(=O)CCC[C@@H](C)NC(=O)[C@H](Cc2ccccc2)N1
+O=C1N[C@@H](CC(C)C)c2occ(C(=O)N[C@@H](Cc3ccc(O)cc3)c3oc([C@@H](CC)N4[C@H](c5scc1n5)CCC4)nn3)n2
+O=C1N(C)[C@@H](CC(C)C)C(=O)NCCCCCCN[C@@H](Cc2ccccc2)C(=O)N(C)[C@@H]1C

@@ -1,0 +1,61 @@
+
+batch_size:
+    value: 128
+desc_mlp_args.activation_name:
+    value: ReLU
+desc_mlp_args.dropout:
+    value: 0
+desc_mlp_args.hidden_dim:
+    value: 128
+desc_mlp_args.input_dim:
+    value: 7
+desc_mlp_args.num_layers:
+    value: 1
+desc_mlp_args.output_dim:
+    value: 128
+early_stopping:
+    value: false
+epochs:
+    value: 200
+fusion_mlp_args.activation_name:
+    value: ReLU
+fusion_mlp_args.dropout:
+    value: 0
+fusion_mlp_args.hidden_dim:
+    value: 256
+fusion_mlp_args.num_layers:
+    value: 4
+fusion_mlp_args.output_dim:
+    value: 1
+gnn_args.gnn_encoder_args.dropout:
+    value: 0.2
+gnn_args.gnn_encoder_args.hidden_channels:
+    value: 512
+gnn_args.gnn_encoder_args.in_channels:
+    value: 175
+gnn_args.gnn_encoder_args.num_layers:
+    value: 4
+gnn_args.gnn_encoder_args.out_channels:
+    value: 512
+gnn_args.gnn_encoder_args.use_embedding_layer:
+    value: true
+gnn_args.gnn_encoder_args.use_residual:
+    value: true
+gnn_args.gnn_encoder_args.vocab_size:
+    value: 185
+gnn_args.gnn_encoder_name:
+    value: ConvGraphEncoder
+learning_rate:
+    value: 0.0006160820436483544
+loss_function:
+    value: MSELoss_fn
+min_epochs:
+    value: 50
+optimizer:
+    value: AdamW
+score_function:
+    value: mean_absolute_error
+use_best_model:
+    value: minimize_score
+weight_decay:
+    value: 0

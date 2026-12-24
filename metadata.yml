@@ -1,48 +1,43 @@
 Identifier: eos2end
 Slug: cyclic-peptide-permeability
 Status: In progress
-Title: GSGE Cyclic Peptide Permeability
-Description: Predicts the passive membrane permeability of cyclic peptides in 
-  the parallel artificial membrane permeability assay (PAMPA), as log10 Papp in 
-  cm/s, clipped to -8 to -4. Each peptide is split into fragments that form a 
-  graph, which is combined with seven 2D and 3D descriptors and scored by an 
-  ensemble of 12 neural networks trained on data from CycPeptMPDB. The authors 
-  report a mean absolute error of 0.33 on 344 test peptides. Not suitable for 
-  small molecules. Stereochemistry is ignored, so D and L variants cannot be 
-  told apart. Transfer to cell-based assays is limited.
+Title: GSGE Cyclic Peptide PAMPA Permeability
+Description: Predicts how well cyclic peptides cross an artificial membrane by
+  passive diffusion (PAMPA assay). GSGE splits each peptide into fragments
+  learned from data and reads them as a graph, adding seven 2D and 3D
+  descriptors. Twelve graph convolutional networks, trained on PAMPA data from
+  CycPeptMPDB, are averaged. The authors report a mean absolute error of 0.33
+  log units on 344 test peptides. Stereochemistry is ignored, so D and L
+  variants cannot be told apart. Transfer to Caco-2 and RRCK cell assays is
+  weak, and small molecules are out of scope. We added a fixed random seed to
+  the 3D step.
 Deployment:
   - Local
-  - Online
-Source: Local, Online
-Source Type: Internal, Replicated, External
-Task: Annotation, Representation, Sampling
-Subtask: Property calculation or prediction, Activity prediction, Featurization,
-  Projection, Similarity search, Generation
+Source: Local
+Source Type: External
+Task: Annotation
+Subtask: Property calculation or prediction
 Input:
   - Compound
 Input Dimension: 1
 Output:
   - Value
-  - Score
-  - Compound
-  - Text
 Output Dimension: 1
-Output Consistency: Fixed, Variable
-Interpretation: The output of this template model should be interpreted like 
-  this.
+Output Consistency: Fixed
+Interpretation: Predicted log10 PAMPA permeability (Papp, cm/s) from -8 to -4;
+  higher values mean the cyclic peptide is more permeable.
 Tag:
   - Permeability
   - Papp
   - ADME
+  - Chemical graph model
 Biomedical Area:
-  - Biomedical Area 1
-  - Biomedical Area 2
+  - ADMET
 Target Organism:
-  - Target Organism 1
-  - Target Organism 2
-Publication Type: Peer reviewed, Preprint, Other
+  - Any
+Publication Type: Peer reviewed
 Publication Year: 2026
 Publication: https://doi.org/10.1021/acs.jcim.6c01407
 Source Code: https://github.com/CDDLeiden/GSGE-Benchmarking
-License: None
+License: MIT
 Contributor: TiagoJanela

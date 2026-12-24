@@ -1,0 +1,27 @@
+#Li et al cycpeptmpdb calculated desc (excluding MOE desc)
+#Renamed back to VSA_EState9 unlike what li et al used VSA_EState9_mordred
+
+rdkit_desc: ["MolLogP", "fr_Al_OH"]
+mordred_2d_desc: ['VSA_EState9']
+mordred_3d_desc: ['FNSA2','FNSA4','FNSA5','RNCS']
+order: ['VSA_EState9', 'FNSA4', 'RNCS', 'FNSA2', 'FNSA5',  'MolLogP', 'fr_Al_OH']
+name: 'desc_no_moe'
+meta_info: 'Li et al 2024, CycPeptMP, precalculated desc, filtered rdkit/mordred, note that in the df "VSA_EState9" is named "VSA_EState9_mordred"'
+
+desc_mean: 
+  VSA_EState9: 3.683848
+  MolLogP: 2.871691
+  fr_Al_OH: 0.178411
+  FNSA4: -0.036436
+  RNCS: 196.432971
+  FNSA2: -5.104290
+  FNSA5: -0.119190
+desc_std: 
+  VSA_EState9: 2.853416
+  MolLogP: 1.044015
+  fr_Al_OH: 0.406681
+  FNSA4: 0.003998
+  RNCS: 262.588297
+  FNSA2: 1.119356
+  FNSA5: 0.011552
+  

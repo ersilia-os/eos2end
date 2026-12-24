@@ -1,33 +1,39 @@
-Identifier: eos0aaa
-Slug: template-model
+Identifier: eos2end
+Slug: cyclic-peptide-permeability
 Status: In progress
-Title: This is a template model
-Description: |
-  This is a description of the template model.
-  You can use multiple lines in this description.
+Title: GSGE Cyclic Peptide Permeability
+Description: Predicts the passive membrane permeability of cyclic peptides in 
+  the parallel artificial membrane permeability assay (PAMPA), as log10 Papp in 
+  cm/s, clipped to -8 to -4. Each peptide is split into fragments that form a 
+  graph, which is combined with seven 2D and 3D descriptors and scored by an 
+  ensemble of 12 neural networks trained on data from CycPeptMPDB. The authors 
+  report a mean absolute error of 0.33 on 344 test peptides. Not suitable for 
+  small molecules. Stereochemistry is ignored, so D and L variants cannot be 
+  told apart. Transfer to cell-based assays is limited.
 Deployment:
   - Local
   - Online
 Source: Local, Online
 Source Type: Internal, Replicated, External
 Task: Annotation, Representation, Sampling
-Subtask: Property calculation or prediction, Activity prediction, Featurization, Projection, Similarity search, Generation
-Input: 
+Subtask: Property calculation or prediction, Activity prediction, Featurization,
+  Projection, Similarity search, Generation
+Input:
   - Compound
 Input Dimension: 1
-Output: 
+Output:
   - Value
   - Score
   - Compound
   - Text
 Output Dimension: 1
 Output Consistency: Fixed, Variable
-Interpretation: |
-  The output of this template model should be interpreted like this.
+Interpretation: The output of this template model should be interpreted like 
+  this.
 Tag:
-  - Tag 1
-  - Tag 2
-  - Tag 3
+  - Permeability
+  - Papp
+  - ADME
 Biomedical Area:
   - Biomedical Area 1
   - Biomedical Area 2
@@ -36,6 +42,7 @@ Target Organism:
   - Target Organism 2
 Publication Type: Peer reviewed, Preprint, Other
 Publication Year: 2026
-Publication: https://example.com
-Source Code: https://example.com
-License: GPL-3.0-or-later, MIT, Apache-2.0...
+Publication: https://doi.org/10.1021/acs.jcim.6c01407
+Source Code: https://github.com/CDDLeiden/GSGE-Benchmarking
+License: None
+Contributor: TiagoJanela

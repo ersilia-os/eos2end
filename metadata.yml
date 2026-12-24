@@ -1,6 +1,6 @@
 Identifier: eos2end
 Slug: cyclic-peptide-permeability
-Status: In progress
+Status: Ready
 Title: GSGE Cyclic Peptide PAMPA Permeability
 Description: Predicts how well cyclic peptides cross an artificial membrane by 
   passive diffusion (PAMPA assay). GSGE splits each peptide into fragments 
@@ -42,6 +42,17 @@ Source Code: https://github.com/CDDLeiden/GSGE-Benchmarking
 License: MIT
 Contributor: TiagoJanela
 Incorporation Date: '2026-12-24'
+Last Packaging Date: '2026-12-24'
 S3: https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos2end.zip
+DockerHub: https://hub.docker.com/r/ersiliaos/eos2end
+Docker Architecture:
+  - AMD64
+  - ARM64
 Model Size: 124.0
 Environment Size: 1854.0
+Image Size: 567.47
+Computational Performance 1: 31.7
+Computational Performance 2: 22.68
+Computational Performance 3: 42.98
+Computational Performance 4: 252.2
+Computational Performance 5: -1.0

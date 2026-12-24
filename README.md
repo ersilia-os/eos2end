@@ -3,6 +3,7 @@
 Predicts how well cyclic peptides cross an artificial membrane by passive diffusion (PAMPA assay). GSGE splits each peptide into fragments learned from data and reads them as a graph, adding seven 2D and 3D descriptors. Twelve graph convolutional networks, trained on PAMPA data from CycPeptMPDB, are averaged. The authors report a mean absolute error of 0.33 log units on 344 test peptides. Stereochemistry is ignored, so D and L variants cannot be told apart. Transfer to Caco-2 and RRCK cell assays is weak, and small molecules are out of scope. We added a fixed random seed to the 3D step.
 
 This model was incorporated on 2026-12-24.
+Last packaged on 2026-12-24.
 
 ## Information
 ### Identifiers
@@ -34,12 +35,19 @@ Below are the **Output Columns** of the model:
 ### Source and Deployment
 - **Source:** `Local`
 - **Source Type:** `External`
+- **DockerHub**: [https://hub.docker.com/r/ersiliaos/eos2end](https://hub.docker.com/r/ersiliaos/eos2end)
+- **Docker Architecture:** `AMD64`, `ARM64`
 - **S3 Storage**: [https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos2end.zip](https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos2end.zip)
 
 ### Resource Consumption
 - **Model Size (Mb):** `124`
 - **Environment Size (Mb):** `1854`
+- **Image Size (Mb):** `567.47`
 
+**Computational Performance (seconds):**
+- 10 inputs: `31.7`
+- 100 inputs: `42.98`
+- 10000 inputs: `-1`
 
 ### References
 - **Source Code**: [https://github.com/CDDLeiden/GSGE-Benchmarking](https://github.com/CDDLeiden/GSGE-Benchmarking)

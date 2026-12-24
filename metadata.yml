@@ -49,6 +49,7 @@ DockerHub: https://hub.docker.com/r/ersiliaos/eos2end
 Docker Architecture:
   - AMD64
   - ARM64
+Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos2end_v1.sif
 Model Size: 124.0
 Environment Size: 1854.0
 Image Size: 567.47

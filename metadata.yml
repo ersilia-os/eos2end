@@ -43,6 +43,7 @@ License: MIT
 Contributor: TiagoJanela
 Incorporation Date: '2026-12-24'
 Last Packaging Date: '2026-12-24'
+Release: v1.0.0
 S3: https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos2end.zip
 DockerHub: https://hub.docker.com/r/ersiliaos/eos2end
 Docker Architecture:

@@ -1,0 +1,79 @@
+{
+  "eos_id": "eos2end",
+  "slug": "cyclic-peptide-permeability",
+  "task": "Annotation",
+  "subtask": "Property calculation or prediction",
+  "status": "extracted",
+  "caveat": "The model ignores stereochemistry: without it, 4,918 of the 6,545 peptides are identical to another row, often with a different value. Values are limited to -8 to -4. The 344 test peptides are not in the file, but 19 of them match a training row once stereochemistry is removed.",
+  "licence_note": "The licence is that of the CycPeptMPDB article (doi 10.1021/acs.jcim.2c01573, CC BY 4.0), which collects PAMPA values from earlier publications. The database website states no licence and its contact page says All rights reserved. The authors' repository that holds the file has no LICENSE file. The licence is provisional and is to be reviewed.",
+  "label_origin": "measured",
+  "negatives": "none",
+  "training_subset": "train_split",
+  "n_trained": 6545,
+  "data_match": "exact",
+  "approvals": [
+    {
+      "gate": "data",
+      "decision": "use this",
+      "by": "TiagoJanela",
+      "date": "2026-12-24",
+      "note": ""
+    },
+    {
+      "gate": "mapping",
+      "decision": "ok",
+      "by": "TiagoJanela",
+      "date": "2026-12-24",
+      "note": "use the values the model was trained on (y), not the raw PAMPA values"
+    },
+    {
+      "gate": "licence",
+      "decision": "CC-BY-4.0",
+      "by": "TiagoJanela",
+      "date": "2026-12-24",
+      "note": "provisional; to be reviewed with the training data of the other models"
+    },
+    {
+      "gate": "bucket",
+      "decision": "public",
+      "by": "TiagoJanela",
+      "date": "2026-12-24",
+      "note": ""
+    },
+    {
+      "gate": "upload",
+      "decision": "yes",
+      "by": "TiagoJanela",
+      "date": "2026-12-24",
+      "note": ""
+    }
+  ],
+  "ml_task": "regression",
+  "endpoints": [
+    {
+      "name": "pampa_logpapp",
+      "status": "extracted",
+      "file": "data/pampa_logpapp.csv",
+      "n_rows": 6545,
+      "label_type": "continuous",
+      "label_rule": "log10 of the PAMPA apparent permeability Papp, in cm/s, limited by the authors to between -8 and -4",
+      "n_excluded": 448,
+      "n_dropped": 0,
+      "n_unparseable_smiles": 0,
+      "source": "https://github.com/CDDLeiden/GSGE-Benchmarking/blob/6f4921c0d15c4f16b819e309631b47c8026534a9/data/peptide_used.csv",
+      "source_key": "columns SMILES and y, rows in data/splits/Train_index_cv0.npy, cv1 and cv2 (their union)",
+      "dataset_url": "http://cycpeptmpdb.com/",
+      "data_license": "CC-BY-4.0",
+      "data_license_source": "https://doi.org/10.1021/acs.jcim.2c01573",
+      "data_license_basis": "paper-license",
+      "confidence": "high",
+      "evidence": "The 12 networks in the Hub are byte-identical to those in experiments/gcn_7desc_mlp/hpo_results of the authors' repository at 6f4921c. The known values in their validation and test result files equal column y at the rows of data/splits. The training configuration reads data/peptide_used.csv (experiments/gcn_7desc_mlp/config_holdout_evaluation_.yaml).",
+      "note": "The model averages 12 networks (4 seeds, 3 folds). Each was trained on 6,201 of these peptides and used the other 344 to choose its epoch; the three folds together cover all 6,545. The 344 test peptides (data/splits/Test_index.npy) are not stored. The authors' table has 7,337 rows; 448 have no PAMPA value. Column y is PAMPA limited to -8 to -4, which changes 300 rows (228 are -10 in the PAMPA column, which keeps the original values). SMILES are stored as published; the authors remove stereochemistry and charges before training. The seven input descriptors are scaled with the mean and standard deviation of all 7,337 rows, test peptides included (no labels involved). The networks read graphs of 185 fragments from a vocabulary shipped as model/checkpoints/gsge_vocab.pkl; the molecules it was built from are not recorded in the file."
+    }
+  ],
+  "migration": {
+    "from": "December 2026 record (training_data.json with manifest and coverage tables)",
+    "collected": "December 2026",
+    "converted": "2026-12-28"
+  }
+}
